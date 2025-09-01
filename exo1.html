@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de NTSOLANI GUYFECH</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+  
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1e1e33, #2a0c0c);
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+    img {
+      max-width: 100%;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      background: #19344f;
+      padding: 15px;
+      border-radius: 20px;
+      color: white;
+      box-shadow: 0 4px 15px rgba(147, 114, 114, 0.4);
+    }
+    h2 {
+      font-size: 2em;
+      color: #ffd700;
+    }
+    .hero {
+      text-align: center;
+      background: rgba(13, 65, 99, 0.421);
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 8px 24px rgba(58, 169, 248, 0.5);
+      margin-bottom: 40px;
+    }
+    .hero img, .image-pa img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+    .hero img:hover {
+      transform: scale(1.05);
+    }
+    .buttons, .links-container, .social-icons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .buttons a, .links-container a {
+      padding: 12px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      background: #050506;
+      transition: 0.3s;
+    }
+    .buttons a:hover, .links-container a:hover {
+      background: #4f92b1;
+      transform: translateY(-3px);
+      color: #000;
+    }
+    .projects-container, .articles-section, .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project-card, .article-card, .skill-card {
+      background: rgba(255, 245, 245, 0.05);
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgb(255, 252, 252);
+      transition: 0.3s;
+      border-left: 5px solid #4f46e5;
+    }
+    .project-card:hover, .article-card:hover, .skill-card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 248, 248, 0.1);
+    }
+    .article-icon {
+      font-size: 2em;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .final-section {
+      text-align: center;
+      border-top: 4px solid #223538;
+      border-radius: 15px 15px 0 0;
+      box-shadow: 0 8px 24px rgba(58, 169, 248, 0.5);
+    }
+    .social-icons img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      transition: transform 0.3s;
+    }
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+     /* Styles spécifiques pour organiser les médias */
+  .media-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+  }
+  .media-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+  }
+  .media-img:hover {
+    transform: scale(1.05);
+  }
+  .media-video {
+    width: 320px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  .flyers .media-img {
+    width: 150px;
+    height: auto;
+  }
+  </style>
+   <script>
+      const qr = new QRious({
+          element: document.getElementById('qr-code'),
+          value: "file:///C:/Users/pc/Documents/html%20sae/exo1.html",
+          size: 200
+        });
+ </script>
+</head>
+<body>
+
+  <!-- Partie 1 : Accueil -->
+  <section class="hero">
+    <img src="./IMG_0018.jpg" alt="Photo de profil">
+    <h1>NTSOLANI GUYFECH</h1>
+    <h2>Étudiant en BTS Audiovisuel</h2>
+    <p>Bienvenue sur mon portfolio ! Découvrez ici mes projets, mes compétences et mon parcours.</p>
+  </section>
+  <div class="buttons">
+    <a href="#presentation">Présentation</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#projets">Projets</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <!-- Partie 2 : Présentation -->
+  <section id="presentation" class="container">
+    <h1>À propos de moi</h1>
+    <p>Je m'appelle <strong>NTSOLANI GUYFECH</strong>, étudiant en <strong>Bts Audiovisuel</strong> à PARIS'COM SUP. Curieux, créatif et motivé, je me passionne pour la post-production, le montage vidéo et la création de contenus visuels. Je souhaite développer mes compétences techniques et artistiques au sein d'une entreprise dynamique en alternance .</p>
+
+    <h3>PASSION</h3>
+    <div class="skill-card">
+      <div >* Montage vidéo : DaVinci Resolve, CapCut</div>
+      <div >* Création visuelle : vidéos courtes, habillages, affiches</div>
+   </div>
+
+    <h2>Mes Compétences</h2>
+    <h3>Techniques :</h3>
+    <div class="skills">
+      <div class="skill-card">Montage vidéo ( DaVinci Resolve, CapCut)</div>
+      <div class="skill-card">Création de contenus visuels ( vidéos courtes, stories, habillages simples)</div>
+      <div class="skill-card">Création graphique : affiches, visuels pour événements</div>
+    </div>
+
+    <h3>Humaines :</h3>
+    <div class="skills">
+      <div class="skill-card"> idées visuelles et concepts de vidéos</div>
+      <div class="skill-card">souci du détail dans le montage</div>
+      <div class="skill-card">planification des étapes de création</div>
+    </div>
+  </section>
+
+<!-- Partie 3 : Projets -->
+<section id="projets">
+  <h1>Mes Projets</h1>
+  <div class="projects-container">
+
+    <!-- Projet Vidéos -->
+    <div class="project-card">
+      <h2>Montage de vidéos des réseaux sociaux</h2>
+      <p><strong>Description :</strong> Création de contenus vidéo (sport, musique) destinés à Instagram et TikTok.</p>
+      <p><strong>Ce que j'ai fait :</strong></p>
+      <ul>
+        <li>Tournage sur smartphone</li>
+        <li>Montage sur CapCut et DaVinci Resolve</li>
+        <li>Ajout de transitions, effets, musique</li>
+      </ul>
+      <p><strong>Compétences :</strong> Montage, rythme, sens du cadrage</p>
+      
+      <div class="media-container">
+        <img src="capcut.jpg" alt="Logo CapCut" class="media-img" />
+        <img src="davinci.jpg" alt="Logo DaVinci Resolve" class="media-img" />
+        <video controls class="media-video">
+          <source src="video capcut.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+      </div>
+    </div>
+
+    <!-- Projet Flyers -->
+    <div class="project-card">
+      <h2>Création d’affiches et visuels événementiels</h2>
+      <p>Création graphique (mise en page, typographie).</p>
+      <ul>
+        <li>Utilisation de Canva et Figma</li>
+        <li>Gestion d’erreurs</li>
+        <li>Terminal</li>
+      </ul>
+      <p><strong>Compétences :</strong> Création visuelle, composition</p>
+
+      <div class="media-container flyers">
+        <img src="fly.jpg" alt="Flyer 1" class="media-img" />
+        <img src="Flyer Promotion Voyage tourisme France photos moderne et minimaliste noir et blanc.jpg" alt="Flyer 2" class="media-img" />
+        <img src="(Flyer).jpg" alt="Flyer 3" class="media-img" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Partie 4 : Blog -->
+  <section id="blog">
+    <h1>Mes Articles</h1>
+    <div class="articles-section">
+      <div class="article-card">
+          <span class="article-icon"></span>
+          <h3>Comment j’ai monté ma première vidéo</h3>
+          <p>Découvrez les étapes, les outils et les erreurs à éviter quand on débute avec DaVinci Resolve.</p>
+        <a href="logo davinci.jpeg" style="text-decoration: none; color: inherit;">
+          <div class="article-card" style="cursor: pointer;">
+            <span class="article-icon"></span>
+            <h3>Mes outils préférés pour créer du contenu</h3>
+            <p>CapCut, Canva : mes essentiels pour réaliser des vidéos et visuels percutants.</p>
+            <div style="border:1px solid #ccc; padding: 10px;">
+              <img src="logo davinci.jpeg" width="150">
+              <img src="logocanva.jpeg" width="150">
+              <img src="logocapcut.jpeg" width="200">
+            </div>
+          </div>
+        </a>
+
+          
+          <div class="article-card">
+            <span class="article-icon"></span>
+            <h3> Storytelling en vidéo : 3 clés pour captiver</h3>
+            <p>Comment j’ai appris à structurer une vidéo courte pour qu’elle retienne l’attention.</p>
+            <a href="1.png"></a>
+            <img src="1.png" alt="Image jpg">
+          </div>
+     </div>
+  </section>
+
+  <!-- Partie 5 : Contact -->
+  <section id="contact" class="container final-section">
+    <h1>Découverte</h1>
+    <p>Merci d’avoir visité mon portfolio. Mon objectif est d’apprendre, innover et relever de nouveaux défis. Si mon univers vous intéresse, n’hésitez pas à me contacter.</p>
+    <h2>Visite le site !</h2>
+      <div class="links-container">
+        <a href="#">Accueil</a>
+        <a href="#presentation">Présentation</a>
+        <a href="#projets">Projets</a>
+      </div>
+      <div style="margin-top: 40px; text-align: center;">
+         <h2>Scanner le QR Code pour ouvrir mon exo1.html</h2>
+         <canvas id="qr-code" style="margin: 20px auto;"></canvas>
+      </div>
+
+      <div class="social-icons">
+          <a href="#"><img src="./téléchargement.jpeg" alt="Facebook"></a>
+          <a href="#"><img src="./téléchargement (1).jpeg" alt="Twitter"></a>
+          <a href="#"><img src="./images.jpeg" alt="YouTube"></a>
+          <a href=""><img src="./téléchargement (2).jpeg" alt="Instagram"></a>
+        </div>
+    <div class="image-pa">
+      <img src="./IMG_0018.jpg" alt="Photo de profil" />
+    </div>
+  </section>
+  <script>
+    const qr = new QRious({
+      element: document.getElementById('qr-code'),
+      value: "file:///C:/Users/pc/Documents/html%20sae/exo1.html",
+      size: 200
+    });
+  </script>
+
+</body>
+</html>
